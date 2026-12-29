@@ -36,7 +36,7 @@ python3 update_abbr.py --semester 1151
 ```
 
 - `id` 是 `https://clubs.ntust.edu.tw/api/v1/public/clubs` 的社團編號，`name` 只供辨識
-- `keywords` 可放多個，不分大小寫；依序包含輸入的字就算符合，例如 `gdgoc`、`googleoc`
+- `keywords` 可放多個，不分大小寫、全形半形；依序包含輸入的字就算符合，例如 `gdgoc`、`ＧＤＧＯＣ`、`googleoc`
 - 社團原本的中英文名稱本來就能搜尋，不用填
 
 ## 授權

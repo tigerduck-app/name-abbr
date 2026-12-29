@@ -36,7 +36,7 @@ python3 update_abbr.py --semester 1151
 ```
 
 - `id` is the club's in `https://clubs.ntust.edu.tw/api/v1/public/clubs`; `name` is only for the reader
-- `keywords` takes any number, in any case; a search also matches one that has its letters in order, such as `gdgoc` or `googleoc`
+- `keywords` takes any number, and case and full or half width do not matter; a search also matches one that has its letters in order, such as `gdgoc`, `ＧＤＧＯＣ` or `googleoc`
 - A club's own Chinese and English names are searched already
 
 ## License
